@@ -1,0 +1,179 @@
+# ─────────────────────────────────────────────────────────────
+# 澄源 —— 版本控制忽略规则
+#
+# 目标：源码进版本库，构建产物、依赖、运行时数据、密钥一律不进。
+# ─────────────────────────────────────────────────────────────
+
+
+# ── 运行时数据（含账号库、会话密钥、数据库、日志）─────────────────
+# backend/storage/ 目录结构：
+#   clar.db            SQLite 主库
+#   users.json         账号库（PBKDF2 哈希）
+#   .session_secret    会话签名密钥
+#   server.log         应用日志
+#   master_data/ uploads/ results/
+# 这些都是本地运行产生的数据，提交源码时不带。
+backend/storage/
+
+# 打包态数据目录（打包后落在 %LOCALAPPDATA%\ChengYuan）
+data/
+
+
+# ── 环境配置与密钥 ───────────────────────────────────────────
+# 只保留 config.defaults.env（出厂默认值，无敏感信息）；
+# 用户覆盖用的 .env 一律不进版本库。
+.env
+.env.*
+!.env.example
+*.env.local
+config.defaults.env.bak
+*.secret
+*.key
+*.pem
+*.p12
+*.pfx
+
+# 出厂默认配置：文件名以 .env 结尾，但不含敏感信息，必须入库
+!backend/config.defaults.env
+!config.defaults.env
+
+# SSH / 部署凭据
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+*.pem
+known_hosts
+.ssh/
+
+
+# ── Python ───────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.installed.cfg
+*.egg
+
+# 虚拟环境
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# 测试与类型检查缓存
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.cache
+nosetests.xml
+.hypothesis/
+
+# 打包工具残留
+*.manifest
+*.spec
+
+
+# ── Node / 前端 ──────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+.yarn/cache
+.yarn/install-state.gz
+
+# 构建产物
+frontend/dist/
+frontend/.vite/
+frontend/.vite-temp/
+frontend/.cache/
+backend/www/
+
+# TypeScript 增量编译信息
+*.tsbuildinfo
+tsconfig.tsbuildinfo
+
+
+# ── 文档产物中的可再生成内容 ─────────────────────────────────
+# 截图与配图由 tools/ 下的脚本一键再生成，不进版本库。
+# 如需随仓库保留示例图，取消下面两行的注释。
+# docs/screenshots/
+# docs/screenshots-light/
+# docs/manual_figs/
+# docs/arch_figs/
+
+# 本地生成的 PDF 预览
+docs/*.pdf
+docs/manual_preview.pdf
+
+# 工具运行日志
+docs/_backend.log
+docs/_backend.log.err
+*.log
+!logs/**/*.log
+
+
+# ── 编辑器 / IDE ────────────────────────────────────────────
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.iml
+*.ipr
+*.iws
+.zed/
+.fleet/
+*.swp
+*.swo
+*~
+.\#*
+\#*\#
+
+# Vim / Emacs / Sublime
+*.un~
+tags
+TAGS
+.project
+.buildpath
+.settings/
+.sublime-project
+.sublime-workspace
+
+
+# ── 操作系统垃圾文件 ─────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+
+# ── 临时文件 ────────────────────────────────────────────────
+tmp/
+temp/
+*.tmp
+*.bak
+*.orig
+*.rej
+*.bak.*
+*.tmp.*

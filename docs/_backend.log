@@ -1,0 +1,76 @@
+13:34:23 | INFO    | app.services.db | 数据库已就绪：E:\Workspace\淡水所\澄源-水产养殖药残监测数据的智能化收集、预警、分析服务\clar-source\backend\storage\clar.db
+13:34:23 | INFO    | app.services.seed | 已有检测数据，跳过演示数据播种
+INFO:     127.0.0.1:63974 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63974 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63974 - "GET /api/meta HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:55756 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56456 - "GET /assets/index-Bto3rGHc.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55756 - "GET /assets/index-CpnB44M_.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56201 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56201 - "GET /api/meta HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49337 - "GET /api/alerts?status=open&page_size=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64120 - "GET /api/stats/overview?months=12 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58477 - "GET /api/trace/market-entries HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60888 - "GET /api/trace/logs?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51324 - "GET /api/alerts?status=open&page_size=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62458 - "GET /api/trace/links?status=&page=1&page_size=15 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55501 - "GET /api/trace/candidates?from_stage=&limit=100 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56350 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49330 - "GET /assets/index-Bto3rGHc.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56350 - "GET /assets/index-CpnB44M_.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58956 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58957 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58958 - "GET /api/meta HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58959 - "GET /api/drugs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58960 - "POST /api/drugs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58961 - "GET /api/drugs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58962 - "DELETE /api/drugs/test_param_x HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58963 - "POST /api/records HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58964 - "GET /api/records?stage=market&page=1&page_size=5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58965 - "PATCH /api/records/191 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58966 - "GET /api/records?stage=seedling&page_size=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58967 - "GET /api/stats/stage/seedling HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58968 - "GET /api/records?stage=aquaculture&page_size=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58969 - "GET /api/stats/stage/aquaculture HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58970 - "GET /api/records?stage=processing&page_size=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58971 - "GET /api/stats/stage/processing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58972 - "GET /api/records?stage=storage&page_size=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58973 - "GET /api/stats/stage/storage HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58974 - "GET /api/records?stage=market&page_size=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58975 - "GET /api/stats/stage/market HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58976 - "GET /api/stats/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58977 - "GET /api/records?stage=market&keyword=%E5%A4%A7%E9%BB%84%E9%B1%BC&page_size=5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58978 - "GET /api/stages/seedling/import-template HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58979 - "GET /api/stages/market/import-template HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58980 - "GET /api/stages/market/import-template.xlsx HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58981 - "GET /api/alerts?page=1&page_size=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58982 - "POST /api/alerts/145/handle HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58983 - "GET /api/trace/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58984 - "GET /api/trace/candidates?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58985 - "GET /api/trace/links?page=1&page_size=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58986 - "GET /api/trace/market-entries HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58987 - "GET /api/trace/path/9 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58988 - "GET /api/trace/logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58989 - "GET /api/subjects?page=1&page_size=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58990 - "GET /api/subjects/40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58992 - "GET /api/drugs HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:58993 - "DELETE /api/records/191 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58994 - "GET /api/alerts?page=1&page_size=200 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58995 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58996 - "GET /api/stages/market/import-template.xlsx HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58997 - "POST /api/stages/market/import HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58998 - "GET /api/records?stage=market&keyword=%E5%AF%BC%E5%85%A5%E6%B5%8B%E8%AF%95-169bc3a5&page_size=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58999 - "GET /api/stages/market/export HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59000 - "DELETE /api/records/192 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59001 - "GET /api/records?stage=market&keyword=%E5%AF%BC%E5%85%A5%E6%B5%8B%E8%AF%95-169bc3a5&page_size=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59002 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59003 - "POST /api/records HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59004 - "POST /api/records HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59005 - "GET /api/trace/candidates?limit=100 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59006 - "POST /api/trace/links HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59007 - "GET /api/trace/path/194 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59008 - "DELETE /api/trace/links/21 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59009 - "GET /api/trace/path/194 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59010 - "GET /api/trace/logs?page=1&page_size=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59011 - "DELETE /api/records/193 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59012 - "DELETE /api/records/194 HTTP/1.1" 200 OK
